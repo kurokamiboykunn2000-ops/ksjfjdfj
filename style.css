@@ -1,0 +1,228 @@
+@charset "utf-8";
+
+body {
+background-color:rgb(218, 204, 186)
+}
+
+body {
+ background-image: url(../images/bg.png);
+ font-size: 16px;
+ font-family: 'arial','Hiragino Sans','Meiryo',sans-serif;
+ color: #333333;
+}
+header {
+ width: 1240px;
+ margin: 0 auto 44px;
+}
+h1 {
+ text-align: center;
+ padding: 20px 0px 16px;
+}
+header nav ul {
+ display: flex;
+ justify-content: center;
+ border-top: 2px solid #7c5d48;
+ border-bottom: 2px solid #7c5d48;
+ background-color: rgba(255,255,255,0,42);
+ padding: 12px 0px 10px;
+}
+header nav ul li {
+ margin: 0 20px;
+}
+header nav ul li a {
+ font-size:22px;
+ font-weight: bold;
+ color: #7c5d48;
+}
+header nav ul li a:hover{
+ text-decoration: underline double;
+}
+div {
+ width: 1240px;
+ margin: 0 auto 50px;
+ display:flex;
+ justify-content: space-between;
+}
+main {
+ flex-basis: 920px;
+ background-color: #ffffff;
+ border-radius: 16px;
+ padding: 62px 72px 32px 72px;
+ box-shadow: 0px 0px 8px rgba(0,0,0,0,16);
+}
+aside {
+flex-basis: 284px;
+}
+h2 {
+  font-size: 25px;
+}
+h3 {
+  font-size: 20px;
+}
+aside nav {
+ border-radius: 16px;
+ background-color: #ffffff;
+ box-shadow: 0px 0px 8px rgba(0,0,0,0,16);
+ padding: 24px 28px;
+ margin-bottom: 24px;
+}
+aside nav h2 {
+ margin-bottom: 18pax;
+ font-size: 22px;
+ font-weight: bold;
+ color: #7c5d48;
+}
+aside nav ul {
+ font-size: 14px;
+}
+.categoryNav ul li {
+ list-style-type: square;
+ color: #7c5d48;
+ margin: 0 0 16px 20px;
+}
+.recentNav ul li {
+ border-bottom: 1px solid #7c5d48;
+ padding-bottom: 10px;
+ margin-bottom: 22px; 
+}
+.recentNav ul {
+ height: 240px;
+ overflow: hidden scroll;
+}
+.sns-block {
+  width: 100%;
+  max-width: 600px;
+  height: 200px;
+  margin: 40px auto;
+  background-image: url("background.jpg"); /* ← ここを好きな画像に */
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.sns-block__overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.sns-block__overlay a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 16px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  transition: background 0.3s, color 0.3s;
+}
+.sns-block__overlay a:hover {
+  background: #fff;
+  color: #000;
+}
+.sns-block {
+  margin: 40px 0;
+}
+.sns-block {
+  height: 120px;
+}
+.sns-block {
+  margin-top: 20px;
+}
+p {
+  letter-spacing: 0.1em;
+  line-height: 1.8;
+}
+h3 {
+  margin: 12px 0;
+}
+h2 {
+  margin: 24px 0;
+}
+h3 {
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 8px;
+}
+.like-box {
+  display: flex;
+  gap: 10px;
+}
+h2 {
+  font-size: 26px;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.15);
+}
+h2 {
+  font-size: 28px;
+  border-left: 6px solid #7c5d48;
+  padding-left: 12px;
+}
+img {
+  width: 300px;
+}
+p {
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 24px;
+  color: #374151;
+}
+.pokemonWEB ul li {
+ border-bottom: 1px solid #7c5d48;
+ padding-bottom: 10px;
+ margin-bottom: 22px; 
+}
+h4 {
+  font-size: 18px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 8px;
+}
+h4 {
+  margin: 12px 0;
+}
+body {
+  font-family:
+    "Hiragino Kaku Gothic ProN",
+    "Yu Gothic",
+    "Meiryo",
+    sans-serif;
+}
+h2::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: #7c5d48;
+  margin-right: 10px;
+}
+h2 {
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+html {
+  scroll-behavior: smooth;
+}
+#toTop {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  padding: 12px 16px;
+  font-size: 14px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  opacity: 0.8;
+  z-index: 1000;
+}
+
+#toTop:hover {
+  opacity: 1;
+}
+html {
+  scroll-behavior: smooth;
+}
+html {
+  scroll-behavior: smooth !important;
+}
